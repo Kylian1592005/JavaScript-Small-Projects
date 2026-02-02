@@ -1,0 +1,25 @@
+{
+	"folders": [
+		{
+			"path": "../../stylesheet"
+		},
+		{
+			"path": "../../My-Website"
+		},
+		{
+			"path": "../../boostrap"
+		},
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../Node"
+		},
+		{
+			"path": "../../abc"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "My-Website"
+	}
+}

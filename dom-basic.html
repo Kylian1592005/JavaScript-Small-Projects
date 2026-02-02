@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Basic</title>
+    
+    <style>
+        .border {
+            border: 2px solid blueviolet;
+        }
+    </style>
+</head>
+<body>
+    <p id="para"></p>
+
+    <script>
+        let p = document.getElementById("para");
+
+        //change content = textcontent 
+        p.innerHTML = "Document Object Model";
+
+        //change style
+        p.style.backgroundColor = "red";
+        p.style.color = "blue";
+        p.style.padding = "14px";
+        p.style.borderRadius = "10px";
+
+        //change class --> add(); remove(); toggle();
+        p.classList.add("border");
+    </script>
+</body>
+</html>

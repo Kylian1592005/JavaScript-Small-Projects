@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class & Object</title>
+</head>
+<body>
+    <script>
+        class Student {
+            constructor(id,name) {
+                this.id = id;
+                this.name = name;
+            }
+
+            getname() {
+                return this.name;
+            }
+        }
+        const student = new Student(100,'Alice');
+        document.write(`ID: ${student.id}<br>`);
+        document.write(`Name: ${student.getname()}`);
+
+        const user = {
+            id: 100,
+            name: "Alice",
+            fruits: ["Aplle","Kiwi"],
+            address: {
+                street: "19th",
+                township: "Latha",
+            }
+        }
+        console.log(user.name);
+        console.log(user.fruits[1]);
+        console.log(user.address.township);
+
+        //////////////////////////
+
+        const car = {
+            "model year": 2024
+        }
+        console.log(car["model year"])
+    </script>
+</body>
+</html>

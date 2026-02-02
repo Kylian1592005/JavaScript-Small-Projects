@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom event</title>
+</head>
+
+    <style>
+        body {
+            transition: .5s;
+        }
+    </style>
+<body>
+    <button onclick="gold()">Gold</button>
+    <button onclick="reset()">RESET</button>
+
+    <script>
+        let  body = document.querySelector("body");
+
+        function gold() {
+            body.style.backgroundColor = "gold";
+        }
+        function reset() {
+            body.style.backgroundColor = "white";
+        }
+    </script>
+</body>
+</html>
